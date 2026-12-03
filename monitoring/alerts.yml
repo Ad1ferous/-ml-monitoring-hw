@@ -1,0 +1,20 @@
+groups:
+  - name: ml_model_alerts
+    rules:
+      - alert: LowF1Score
+        expr: model_f1_score < 0.75
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Падение качества модели"
+          description: "Текущий F1 score: {{ $value }}."
+          
+      - alert: FairnessViolation
+        expr: model_disparate_impact < 0.8
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Нарушение fairness (смещение)"
+          description: "Disparate impact составил {{ $value }} (порог < 0.8)."

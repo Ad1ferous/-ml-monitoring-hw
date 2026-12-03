@@ -1,0 +1,39 @@
+
+<html>
+<head><meta charset='utf-8'><title>Drift Report</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 40px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+th { background-color: #2c3e50; color: white; }
+.drift-yes { background-color: #ffcccc; font-weight: bold; }
+.drift-no { background-color: #ccffcc; }
+h1 { color: #2c3e50; }
+</style>
+</head>
+<body>
+<h1>Отчёт о дрифте данных (Data Drift Report)</h1>
+<p><b>Метод:</b> KS-тест (числовые) / Chi-square (категориальные), порог p-value = 0.05</p>
+<table>
+<tr><th>Признак</th><th>Тип</th><th>Статистика</th><th>p-value</th><th>Дрифт</th></tr>
+<tr class='drift-yes'><td>checking_status</td><td>categorical</td><td>11.0509</td><td>1.15e-02</td><td>ДА</td></tr>
+<tr class='drift-no'><td>duration</td><td>numeric</td><td>0.0324</td><td>9.76e-01</td><td>НЕТ</td></tr>
+<tr class='drift-yes'><td>credit_history</td><td>categorical</td><td>24.4004</td><td>6.64e-05</td><td>ДА</td></tr>
+<tr class='drift-yes'><td>purpose</td><td>categorical</td><td>17.6828</td><td>3.90e-02</td><td>ДА</td></tr>
+<tr class='drift-no'><td>credit_amount</td><td>numeric</td><td>0.0529</td><td>5.83e-01</td><td>НЕТ</td></tr>
+<tr class='drift-yes'><td>savings_status</td><td>categorical</td><td>27.0878</td><td>1.91e-05</td><td>ДА</td></tr>
+<tr class='drift-yes'><td>employment</td><td>categorical</td><td>11.5095</td><td>2.14e-02</td><td>ДА</td></tr>
+<tr class='drift-no'><td>installment_commitment</td><td>numeric</td><td>0.0229</td><td>1.00e+00</td><td>НЕТ</td></tr>
+<tr class='drift-yes'><td>other_parties</td><td>categorical</td><td>13.2643</td><td>1.32e-03</td><td>ДА</td></tr>
+<tr class='drift-no'><td>residence_since</td><td>numeric</td><td>0.0305</td><td>9.87e-01</td><td>НЕТ</td></tr>
+<tr class='drift-yes'><td>property_magnitude</td><td>categorical</td><td>13.879</td><td>3.07e-03</td><td>ДА</td></tr>
+<tr class='drift-yes'><td>age</td><td>numeric</td><td>0.2352</td><td>1.13e-10</td><td>ДА</td></tr>
+<tr class='drift-no'><td>other_payment_plans</td><td>categorical</td><td>2.0195</td><td>3.64e-01</td><td>НЕТ</td></tr>
+<tr class='drift-no'><td>housing</td><td>categorical</td><td>1.9055</td><td>3.86e-01</td><td>НЕТ</td></tr>
+<tr class='drift-no'><td>existing_credits</td><td>numeric</td><td>0.0386</td><td>9.02e-01</td><td>НЕТ</td></tr>
+<tr class='drift-no'><td>job</td><td>categorical</td><td>5.4445</td><td>1.42e-01</td><td>НЕТ</td></tr>
+<tr class='drift-no'><td>num_dependents</td><td>numeric</td><td>0.0262</td><td>9.98e-01</td><td>НЕТ</td></tr>
+<tr class='drift-no'><td>own_telephone</td><td>categorical</td><td>0.5185</td><td>4.71e-01</td><td>НЕТ</td></tr>
+<tr class='drift-no'><td>foreign_worker</td><td>categorical</td><td>1.7306</td><td>1.88e-01</td><td>НЕТ</td></tr>
+<tr class='drift-no'><td>sex</td><td>categorical</td><td>0.6731</td><td>4.12e-01</td><td>НЕТ</td></tr>
+</table></body></html>

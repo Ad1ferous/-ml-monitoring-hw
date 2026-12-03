@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+catboost_info/
+data/
+models/
+reports/
+screenshots/
+.vscode/
